@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Kingdom Bridge Mission (KBM)",
+  "description": "그리스도의 몸 된 지체들이 연합하여 하나님 나라를 전하는 거룩한 다리, 킹덤 브릿지 미션의 공식 플랫폼입니다.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
